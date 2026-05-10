@@ -1,0 +1,14 @@
+# Entorno virtual
+.venv/
+
+# Datos biométricos y archivos generados
+dataset/
+modelo/
+registros/
+
+# Archivos del sistema
+.DS_Store
+
+# Caché de Python
+__pycache__/
+*.pyc
